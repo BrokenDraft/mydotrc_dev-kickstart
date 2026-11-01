@@ -1,5 +1,6 @@
-bindsym XF86MonBrightnessDown exec brightnessctl -d intel_backlight s 10%-
-bindsym XF86MonBrightnessUp exec brightnessctl -d intel_backlight s 10%+
+# uncomment below if not working
+# bindsym XF86MonBrightnessDown exec brightnessctl -d intel_backlight s 10%-
+# bindsym XF86MonBrightnessUp exec brightnessctl -d intel_backlight s 10%+
 
 
 # Display settings of the framework13
@@ -9,6 +10,12 @@ output eDP-1 {
 	allow_tearing no
 	adaptive_sync disabled
 	max_render_time off
+}
+
+output "ASUSTek COMPUTER INC PA278CFRV SBLMYX001976" {
+    mode 2560x1440@99.946Hz
+    pos 1440 0
+    scale 1
 }
 
 input 2362:628:PIXA3854:00_093A:0274_Touchpad {

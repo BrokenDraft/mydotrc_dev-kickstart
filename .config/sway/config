@@ -113,6 +113,12 @@ include /etc/sway/config-vars.d/*
 #
 # Workspaces:
 #
+    # Move focused workspace to next output (monitor)
+    bindsym $mod+Control+Shift+Right move workspace to output right
+    bindsym $mod+Control+Shift+Left move workspace to output left
+    bindsym $mod+Control+Shift+Down move workspace to output down
+    bindsym $mod+Control+Shift+Up move workspace to output up
+    
     # Switch to workspace
     bindsym $mod+1 workspace number 1
     bindsym $mod+2 workspace number 2
@@ -231,6 +237,10 @@ bar swaybar_command waybar
 #        inactive_workspace #32323200 #32323200 #5c5c5c
 #    }
 #}
+
+# Appearance stuff
+default_border pixel
+
 
 include /etc/sway/config.d/*
 include /home/user/.config/sway/config.d/*

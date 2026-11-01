@@ -2,9 +2,11 @@
 export PATH=$PATH:~/.local/bin
 export PATH=$PATH:/usr/local/go/bin
 export PATH=$PATH:~/.local/odin
-
+export PATH="${HOME}/.bin:${PATH}"
 #-----------------------------
 
+alias pof='systemctl poweroff'
+alias andro='distrobox enter android-debian'
 alias dbx='distrobox'
 alias dev='dbx enter dev-debian'
 alias vibe='vibe --continue'
