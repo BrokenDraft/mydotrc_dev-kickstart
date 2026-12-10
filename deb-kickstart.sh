@@ -13,7 +13,7 @@ mkdir -p $LOCALBIN
 
 
 # Get base packages
-MYPACKAGES=("gwenview" "brightnessctl" ""network-manager" "rfkill" ""llvm" "clang" "git" "curl" "wget" "python3" "tar" "distrobox")
+MYPACKAGES=("gwenview" "brightnessctl" ""network-manager" "rfkill" ""llvm" "clang" "git" "curl" "wget" "python3" "tar" "distrobox" "gnome-keyring" "libsecret-1-0" "libsecret-tools" "dbus-x11")
 sudo apt install ${MYPACKAGES[@]} -y
 
 addline_profile() {
